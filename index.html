@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Little Christmas Surprise For You</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Kalam:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow"></canvas>
+<div class="garland" id="garland"></div>
+<button id="mute" class="round" aria-label="Mute sound">🔊</button>
+<button id="back" class="round" aria-label="Go back" hidden>←</button>
+
+<main>
+  <section class="screen active">
+    <h1>A Little Christmas Surprise For You...</h1>
+    <div class="tree" id="tree"><span class="star">★</span><i></i><i></i><i></i><b></b></div>
+    <button class="btn" id="begin">Let's Begin 🎄</button>
+  </section>
+
+  <section class="screen">
+    <div class="card">
+      <h2>Before Your Surprise... ❤️</h2>
+      <div class="envelope" id="envelope"><div class="paper"></div><div class="flap"></div><div class="seal">❤</div></div>
+      <button class="btn" id="openLetter">Open My Letter 💌</button>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="card">
+      <div id="giftStage">
+        <h2>Santa left something...</h2>
+        <div class="gift" id="gift"><div class="lid">🎀</div><div class="box"></div></div>
+        <p class="count" id="count" aria-live="polite"></p>
+        <button class="btn" id="openGift">Open the gift 🎁</button>
+      </div>
+      <div id="reveal" hidden>
+       <figure class="photo"><img id="santa" src="photos/me.png" alt="Your Santa"></figure>
+        <h2 class="pop">HO HO HO! 🎅</h2>
+        <p class="pop">Your very own Anonymous Santa is here!</p>
+        <p class="pop">Hau hau! 😂</p>
+        <p class="pop">Miss you! ❤️</p>
+        <p class="pop">I want to meet a person jiske liye mere paas ek gift hai...</p>
+        <p class="pop">Itne cartoon wale Santa se toh woh zaroor milegi! 😂🎁</p>
+        <p class="pop big">So, when are we meeting, Supreme Court?</p>
+        <button class="btn pop" data-go="3">Continue ✨</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="card">
+      <p>Anyway, jokes apart...</p>
+      <p>I genuinely hope this Christmas brings you all the happiness you deserve.</p>
+      <h2>Merry Christmas, My Favourite Person. ❤️🎄</h2>
+      <p>christmas to bas ek way hai but main chahunga ki tumhara har din itna hi beautiful ho full of wishes ho</p>
+<p>thoda modern aur classy lagta hai na ye fest to tum ho bhi classy so obviously just feels to my home ....</p>
+<p><strong>a wish for my home<br>— ghar wala santa 🎅</strong></p>
+      <button class="btn" id="hug">One Last Hug 🤗</button>
+      <button class="link" id="replay">Replay the surprise ↺</button>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="letter" hidden>
+  <div class="sheet" role="dialog" aria-label="My letter">
+    <button class="close" data-close aria-label="Close letter">✕</button>
+    <div id="message">
+      <p>This is to say that this surprise aisa hai ki main anonymous naam to likhunga but phir bhi tumhe pata chal jaega ki ye kkiska hai</p>
+      <p>its a surprise to my supreme court ....</p>
+      <p>the one who feels like my home my place my emotions my anger my happiness everything that my mood  does relies on her</p>
+      <p>aur es christmas me make sure karta hun ki santa claus hota hai ki nahi ye nahi pata but tumhari saari wish puri ho es christmas  me</p>
+      <p>merry christmas enjoy your day ...</p>
+      <p>to my most favorite person in the world jisko main kabhi bhulna chahunga bhi to bhi bhul  nahi paunga</p>
+      <p>the one who doesn't share bloodline but still feels home for me always ...</p>
+      <p>its just for her only for her no one else can have this merry christmas surprise</p>
+      <div class="after">
+        <p><strong>Okay, now comes the actual surprise... 👀</strong></p>
+        <button class="btn" data-go="2">Wait, There's More! 🎁</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="hugModal" hidden>
+  <div class="sheet center" role="dialog" aria-label="A Christmas hug">
+    <button class="close" data-close aria-label="Close">✕</button>
+    <div class="hugger"><span>🤗</span></div>
+    
+    <h2>Sending you the warmest Christmas hug. ❤️</h2>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
